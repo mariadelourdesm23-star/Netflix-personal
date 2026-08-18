@@ -6,6 +6,7 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+  animation: fadeIn 1.5s ease-in-out;
 }
 
 /* Navbar */
@@ -86,14 +87,14 @@ body {
   width: 200px;
   text-align: center;
 }
-.tarjeta video {
+.tarjeta img, .tarjeta video {
   width: 100%;
   height: 280px;
   border-radius: 8px;
   object-fit: cover;
   transition: transform 0.3s ease;
 }
-.tarjeta video:hover { transform: scale(1.05); }
+.tarjeta img:hover, .tarjeta video:hover { transform: scale(1.05); }
 .tarjeta p { margin-top: 10px; font-size: 14px; }
 
 /* Botones carrusel */
@@ -139,26 +140,7 @@ body {
   cursor: pointer;
 }
 
-/* Responsivo */
-@media (max-width: 768px) {
-  .menu { display: none; flex-direction: column; gap: 10px; background-color: #141414; padding: 10px; }
-  .menu.active { display: flex; }
-  .menu-toggle { display: block; }
-  .tarjeta { width: 150px; }
-  .banner { height: 250px; padding-left: 20px; }
-  .banner h1 { font-size: 22px; }
-  .banner p { font-size: 14px; }
-}
-.tarjeta img {
-  width: 100%;
-  height: 280px;
-  border-radius: 8px;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-.tarjeta img:hover {
-  transform: scale(1.05);
-}
+/* Texto animado */
 #textoCancion {
   position: fixed;
   bottom: 10px;
@@ -171,29 +153,27 @@ body {
   font-family: Arial, sans-serif;
   animation: aparecer 2s ease-in-out infinite alternate;
 }
-
 @keyframes aparecer {
-  from {
-    opacity: 0.3;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-/* Efecto de entrada general */
-body {
-  animation: fadeIn 1.5s ease-in-out;
+  from { opacity: 0.3; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+/* Responsivo */
+@media (max-width: 768px) {
+  .menu { display: none; flex-direction: column; gap: 10px; background-color: #141414; padding: 10px; }
+  .menu.active { display: flex; }
+  .menu-toggle { display: block; }
+  .tarjeta { width: 150px; }
+  .banner { height: 250px; padding-left: 20px; }
+  .banner h1 { font-size: 22px; }
+  .banner p { font-size: 14px; }
+}
+@media (max-width: 480px) {
+  .navbar { flex-direction: column; text-align: center; }
+  .menu a { display: block; margin: 5px 0; }
+  .tarjeta { width: 100%; }
+  .carrusel { flex-direction: column; align-items: center; }
+  .banner { height: 180px; padding-left: 10px; }
+  .banner h1 { font-size: 18px; }
+  .banner p { font-size: 12px; }
 }
