@@ -177,3 +177,19 @@ body {
   .banner h1 { font-size: 18px; }
   .banner p { font-size: 12px; }
 }
+/* Ajuste para que los videos se adapten al tamaño del contenedor */
+.tarjeta video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* En pantallas pequeñas, los videos se ajustan mejor */
+@media (max-width: 480px) {
+  .tarjeta video {
+    aspect-ratio: auto;
+    max-height: 200px;
+  }
+}
