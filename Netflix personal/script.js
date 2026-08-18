@@ -57,7 +57,6 @@ if (btnReproducir && modalVideo) {
     modal.style.display = "block";
     modalVideo.src = "video6.mp4"; // tu video destacado
     modalVideo.play();
-    musica.play(); // activa música si estaba bloqueada
   });
 }
 
@@ -120,46 +119,19 @@ cerrar.addEventListener("click", () => {
   modalVideo.pause();
 });
 
-// 🎵 Música aleatoria con texto dinámico
+// 🎵 Música de fondo con botón Play/Pause
 const musica = document.getElementById("musicaFondo");
-const textoCancion = document.createElement("div");
-textoCancion.id = "textoCancion";
-document.body.appendChild(textoCancion);
+const btnMusica = document.getElementById("btnMusica");
 
-const playlist = [
-  { src: "musica/Perfect.mp3", nombre: "Perfect - Ed Sheeran" },
-  { src: "musica/Procura.mp3", nombre: "Procura - Chichi Peralta" },
-  { src: "musica/Living Proof.mp3", nombre: "Living Proof - Camila Cabello" },
-  { src: "musica/Never Be the Same.mp3", nombre: "Never Be the Same - Camila Cabello" },
-  { src: "musica/theres nothing hold.mp3", nombre: "There's Nothing Holdin' Me Back - Shawn Mendes" }
-];
+let reproduciendo = false;
 
-let lastSong = null;
-
-function elegirCancionAleatoria() {
-  let nuevaCancion;
-  do {
-    nuevaCancion = playlist[Math.floor(Math.random() * playlist.length)];
-  } while (nuevaCancion === lastSong);
-  lastSong = nuevaCancion;
-  return nuevaCancion;
-}
-
-// Al cargar la página intenta reproducir
-window.addEventListener("load", () => {
-  const cancion = elegirCancionAleatoria();
-  musica.src = cancion.src;
-  musica.play().catch(() => {
-    console.log("El navegador bloqueó el autoplay, se activará al tocar la pantalla.");
-  });
-  textoCancion.textContent = "🎵 Sonando: " + cancion.nombre;
-});
-
-// Si el navegador bloquea, se activa con cualquier clic
-document.body.addEventListener("click", () => {
-  if (musica.paused) {
+btnMusica.addEventListener("click", () => {
+  if (reproduciendo) {
+    musica.pause();
+    btnMusica.textContent = "🎵 Reproducir música";
+  } else {
     musica.play();
+    btnMusica.textContent = "⏸️ Pausar música";
   }
+  reproduciendo = !reproduciendo;
 });
-
-musica.loop = true;
