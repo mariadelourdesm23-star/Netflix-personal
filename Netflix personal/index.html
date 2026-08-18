@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix de Mi Novia ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Netflix</div>
+    <nav class="menu">
+      <a href="#">Inicio</a>
+      <a href="#">Momentos</a>
+      <a href="#">Maravillosos</a>
+    </nav>
+    <div class="menu-toggle">☰</div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>Inicio</h1>
+    <p>Recuerdos que nunca olvidaremos...</p>
+    <button class="banner-btn" id="btnReproducir">Ver ahora ▶</button>
+    <video id="videoDestacado" autoplay muted loop playsinline>
+      <source src="video6.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- Sección Momentos -->
+  <section class="catalogo">
+    <h2>Momentos</h2>
+    <div class="contenedor-carrusel">
+      <button class="boton prev">◀</button>
+      <div class="carrusel">
+        <div class="tarjeta">
+          <img src="Pelicula1.jpg" alt="Momento especial">
+          <p>Me gusta estar contigo, amorcito ❤️</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Pelicula2.jpg" alt="Momento especial">
+          <p>Contigo digo SÍ a todo 🌳</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Pelicula3.jpg" alt="Momento especial">
+          <p>Yo porque te extrañoooo 💫</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video4.mp4" type="video/mp4">
+          </video>
+          <p>Eres increíble 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video5.mp4" type="video/mp4">
+          </video>
+          <p>Mazapancito y yo en el cine 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video6.mp4" type="video/mp4">
+          </video>
+          <p>Cómo comenzó todo 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video7.mp4" type="video/mp4">
+          </video>
+          <p>Me encanta agarrar tu manita amorcito 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video8.mp4" type="video/mp4">
+          </video>
+          <p>Ese dia ya te queria besuquear jejejeje ❤️</p>
+        </div>
+      </div>
+      <button class="boton next">▶</button>
+    </div>
+  </section>
+
+  <!-- Sección Maravillosos -->
+  <section class="catalogo">
+    <h2>Maravillosos</h2>
+    <div class="contenedor-carrusel">
+      <button class="boton prev">◀</button>
+      <div class="carrusel">
+        <div class="tarjeta">
+          <img src="Pelicula4.jpg" alt="Recuerdo especial">
+          <p>Mi Mapachitooo ❤️</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Pelicula5.jpg" alt="Recuerdo especial">
+          <p>Soy muy feliz por tenerte en mi vida 🌳</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Pelicula6.jpg" alt="Recuerdo especial">
+          <p>Me encantaaaaaa💫</p>
+        </div>
+        <div class="tarjeta">
+  <img src="Pelicula7.jpg" alt="Recuerdo especial">
+  <p>Ese día no lo olvidaré jamás 😂💖</p>
+</div>
+<div class="tarjeta">
+  <img src="Pelicula8.jpg" alt="Recuerdo especial">
+  <p>Me encanta verte feliz con tu familia mi amor 🥳💖</p>
+</div>
+<div class="tarjeta">
+  <img src="Pelicula9.jpg" alt="Recuerdo especial">
+  <p>Tu toda piciosaaaa 🥰 💖</p>
+</div>
+<div class="tarjeta">
+  <img src="Pelicula10.jpg" alt="Recuerdo especial">
+  <p>Contigo todo es bonitooo 🥺❤️</p>
+</div>
+<div class="tarjeta">
+  <img src="Pelicula11.jpg" alt="Recuerdo especial">
+  <p>Me encanta pasar momentos contigo💖</p>
+</div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video1.mp4" type="video/mp4">
+          </video>
+          <p>Eres mi mejor aventura 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video2.mp4" type="video/mp4">
+          </video>
+          <p>Siempre contigo, en cada instante 🎬</p>
+        </div>
+        <div class="tarjeta">
+          <video autoplay loop muted playsinline>
+            <source src="video3.mp4" type="video/mp4">
+          </video>
+          <p>Nuestra historia apenas comienza 🎬</p>
+        </div>
+      </div>
+      <button class="boton next">▶</button>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="cerrar">&times;</span>
+      <video controls autoplay muted></video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
